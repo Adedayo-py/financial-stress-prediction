@@ -70,6 +70,22 @@ Gradient Boosting was selected as the final model candidate because it achieved 
 
 These are the two primary evaluation metrics for the project, weighted at 60% and 40%, respectively.
 
+## Interpreting the Model Performance
+
+The evaluation results highlight the importance of considering multiple performance metrics when selecting a classification model, particularly when working with imbalanced datasets.
+
+- **Log Loss:** Measures the accuracy of predicted probabilities, with lower values indicating better performance.
+- **ROC-AUC:** Measures the model's ability to distinguish between the financially stressed and non-stressed classes. Higher values indicate better discrimination.
+- **Precision:** Represents the proportion of customers predicted to experience financial stress who actually belong to the stressed class.
+- **Recall:** Measures the proportion of actual financially stressed customers correctly identified by the model.
+- **F1-score:** Provides a balance between precision and recall.
+
+Although Gradient Boosting achieved the best Log Loss and ROC-AUC scores, its recall at the default classification threshold was relatively low. This indicates that it failed to identify a substantial proportion of customers experiencing financial stress.
+
+In contrast, Balanced Logistic Regression achieved considerably higher recall, demonstrating the trade-off between identifying more financially stressed customers and maintaining prediction precision.
+
+These results highlight why model selection should consider the project's primary evaluation objectives as well as the practical implications of false negatives and false positives.
+
 ## Key Findings
 
 Feature importance analysis from both tree-based models consistently highlighted:
